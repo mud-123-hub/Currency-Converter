@@ -1,0 +1,141 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: rgba(234, 229, 208, 0.654);
+}
+
+.mainSection {
+    margin-top: 40px;
+    margin-left: 400px;
+    height: 400px;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid black;
+}
+
+.headding {
+    font-size: 30px;
+    margin-bottom: 20px;
+    /* color: purple; */
+}
+
+input {
+    outline: none;
+    height: 34px;
+    width: 310px;
+    border: none;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.main {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.maindrop {
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    padding: 5px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+img {
+    height: 35px;
+    width: 45px;
+    border-radius: 5px;
+}
+
+select {
+    border: none;
+    margin-top: 07px;
+    font-size: 16px;
+    outline: none;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.massage {
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+button {
+    margin-top: 30px;
+    width: 302px;
+    font-size: 20px;
+    padding: 7px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: purple;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkviolet;
+    transition: 0.3s;
+}
+
+
+i {
+    margin-top: 27px;
+    font-size: 25px;
+    color: purple;
+}
+
+@media (max-width: 600px) {
+    .mainSection {
+        margin: 20px auto;
+        width: 90%;
+    }
+
+    input {
+        width: 252px;
+    }
+
+    button {
+        width: 250px;
+    }
+
+    .maindrop {
+        padding: 2px;
+    }
+
+    img {
+        width: 35px;
+    }
+
+    .headding {
+        font-size: 26px;
+        margin-bottom: 20px;
+        font-family: sans-serif;
+    }
+
+    .main {
+        margin-top: 28px;
+    }
+
+    p.enterAmu {
+        margin-top: 39px;
+        font-size: 19px;
+        font-family: sans-serif;
+        font-weight: bold;
+        margin-bottom: 6px;
+    }
+
+    select {
+        margin-top: 8px;
+    }
+
+}
